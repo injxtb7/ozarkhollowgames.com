@@ -423,3 +423,6 @@ footer.site{border:0;box-shadow:none;background:linear-gradient(180deg,#080907,#
 .peek{background:#0e0d0b}
 .peek img{border-radius:0;transform:scale(.86);-webkit-mask:radial-gradient(circle at 50% 50%,#000 60%,transparent 71%);mask:radial-gradient(circle at 50% 50%,#000 60%,transparent 71%)}
 @media (min-width:561px){.peek{top:-62px}}
+/* ROUND 7 (Nick 4:22 PM): iOS Safari painted the blend overlays opaque (fog, no art). Night grade is now baked into *-night.webp; CSS overlays and filter switched off. */
+.face.front img[src*="snawfus"],.face.front img[src*="ozark-howler"]{filter:none}
+.face.front:has(img[src*="snawfus"])::before,.face.front:has(img[src*="ozark-howler"])::before,.face.front:has(img[src*="snawfus"])::after,.face.front:has(img[src*="ozark-howler"])::after{display:none}
