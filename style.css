@@ -153,11 +153,7 @@ footer.site .fname{color:var(--parchment);font-weight:700}
 .peek-say{position:absolute;right:calc(5% + 84px);bottom:100%;margin:0 0 4px;background:var(--parchment);color:var(--ink);border:2px solid var(--ink);padding:4px 10px;font-style:italic;font-size:.85rem}
 
 @media (max-width:760px){
-  :root{--mx:75.8%;--my:24.4%;--e1x:7%;--e1y:40%;--e2x:93%;--e2y:30%;--e3x:84%;--e3y:45%;--lgx:60%;--lgy:40%;--zx:18%;--zy:38%;--zw:30%;--zh:12%;--gw:34%}
   body{font-size:17px}
-  .hero{height:min(216vw,92svh);min-height:520px}
-  .hero-art{aspect-ratio:1179/2556}
-  .moonglow{width:46%}.moon{width:24%}
   .cols{grid-template-columns:1fr}
   .shotrow{gap:10px}
   .shots{grid-template-columns:repeat(2,1fr);gap:22px 14px}
@@ -212,3 +208,31 @@ footer.site .fname{color:var(--parchment);font-weight:700}
   .ghost{transition:none}
   .lit-dark,.lit-glow{transition:none}
 }
+
+/* play triangle: CSS, so iOS never swaps in an emoji */
+.tri{display:inline-block;width:0;height:0;border-style:solid;border-width:.42em 0 .42em .72em;border-color:transparent transparent transparent currentColor;margin-right:.1em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.navtoggle{display:none}
+/* MOBILE: compact header, and the whole key art always shown (nothing cropped); text sits over the art's empty dark foreground */
+@media (max-width:760px){
+  header.site .wrap{flex-wrap:wrap;padding:6px 0;gap:0}
+  .brand img{width:34px;height:34px}.brand{font-size:.8rem;gap:10px}
+  .navtoggle{display:inline-flex;align-items:center;justify-content:center;width:46px;height:44px;background:transparent;border:2px solid var(--tan);color:var(--parchment);cursor:pointer;padding:0}
+  .navtoggle .bars,.navtoggle .bars::before,.navtoggle .bars::after{display:block;width:20px;height:2px;background:var(--parchment);position:relative;content:""}
+  .navtoggle .bars::before{position:absolute;top:-6px;left:0}.navtoggle .bars::after{position:absolute;top:6px;left:0}
+  .js nav.main{display:none;flex-basis:100%;flex-direction:column;gap:0;padding:6px 0 4px;border-top:1px solid var(--bark);margin-top:6px}
+  .js header.site.open nav.main{display:flex}
+  nav.main a{border-bottom:1px solid rgba(185,166,140,.18);padding:12px 6px;font-size:.85rem}
+  .hero{height:auto;min-height:0}
+  .hero-art{position:relative;left:auto;right:auto;bottom:auto;width:100%}
+  .hero-shade{background:linear-gradient(180deg,rgba(11,12,10,0) 55%,rgba(11,12,10,.9) 82%,var(--shadow) 100%)}
+  .hero-text{position:relative;margin-top:0;padding:22px 0 28px}
+}
+@media (max-width:560px){
+  :root{--mx:75.8%;--my:24.4%;--e1x:7%;--e1y:40%;--e2x:93%;--e2y:30%;--e3x:84%;--e3y:45%;--lgx:60%;--lgy:40%;--zx:18%;--zy:38%;--zw:30%;--zh:12%;--gw:34%}
+  .hero-art{aspect-ratio:1179/2556}
+  .moonglow{width:46%}.moon{width:24%}
+  .hero-text{margin-top:-96vw}
+}
+@media (max-width:560px){.hero-text{padding-top:0}}
+@media (max-width:380px){.btn.big{font-size:.92rem;letter-spacing:.03em;padding:14px 10px}}

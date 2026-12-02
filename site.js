@@ -1,6 +1,8 @@
 /* Small, dependency-free. No network calls, no storage, no tracking. */
 (function () {
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nt = document.getElementById('navtoggle'), hd = document.querySelector('header.site');
+  if (nt && hd) nt.addEventListener('click', function () { var o = hd.classList.toggle('open'); nt.setAttribute('aria-expanded', o); });
   // Moon: tap it. Lines are from the game's own text.
   var moon = document.getElementById('moon'), say = document.getElementById('moonsay');
   if (moon && say) {
