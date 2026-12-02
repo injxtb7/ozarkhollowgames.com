@@ -176,7 +176,8 @@
 /* depth: art split into layers that shift at different speeds (mouse, tilt, touch drag) */
 (function () {
   var art = document.querySelector('.hero-art'), hero = document.querySelector('.hero');
-  if (!art || !hero) return;
+  var DEPTH_ON = false; /* Nick 3:48 PM: no depth effect (switched off, not deleted) */
+  if (!DEPTH_ON || !art || !hero) return;
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var tx = 0, ty = 0, x = 0, y = 0, lastIn = -1e9, sx = 0, sy = 0, bx = 0, by = 0;
   function cl(v) { return v < -1 ? -1 : v > 1 ? 1 : v; }

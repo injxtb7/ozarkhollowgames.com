@@ -399,3 +399,19 @@ footer.site{border:0;box-shadow:none;background:linear-gradient(180deg,#080907,#
 .face{box-shadow:0 0 0 1px rgba(232,131,58,.35),0 14px 34px rgba(0,0,0,.6)}
 .face.front:has(img[src*="ozark-howler"])::after{display:none}
 .face.front:has(img[src*="ozark-howler"])::before{background:radial-gradient(circle at 55% 28%,rgb(240,220,190),rgb(175,172,195) 30%,rgb(112,122,156) 72%)}
+/* ===== ROUND 5: depth effect OFF (Nick 3:48 PM); one flat key art; phone framing; fireflies off faces ===== */
+.dl{display:none!important}
+.hero-art picture{transform:none}
+.tilt-btn{display:none!important}
+.hero-art{--hgx:65%;--hgy:25%}
+@media (max-width:560px){.hero-art{animation:none;transform:none}.hero-art{--hgx:59%;--hgy:18%;--hbx:87%;--hby:31%}}
+/* ROUND 5b (Nick 3:48 PM): only motion = mist rolling, moon glow pulse, fireflies */
+.hero-art{animation:none!important;transform:none!important}
+.motes{display:none!important}
+.fog{opacity:.75}
+.fog.f1{animation:roll 48s ease-in-out infinite alternate}
+.fog.f2{opacity:.5;animation:roll 66s ease-in-out infinite alternate-reverse}
+@keyframes roll{from{transform:translateX(-14%)}to{transform:translateX(14%)}}
+.moonglow{animation:moonpulse 6s ease-in-out infinite}
+@keyframes moonpulse{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.95)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.fog,.moonglow{animation:none!important}}
