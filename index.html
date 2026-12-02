@@ -43,7 +43,11 @@
 </picture>
 <div class="moonglow" aria-hidden="true"></div>
 <button class="moon" id="moon" type="button" aria-label="The moon"></button>
-<div class="fog f1" aria-hidden="true"></div><div class="fog f2" aria-hidden="true"></div>
+<div class="fog f1" aria-hidden="true"></div>
+<div class="dl dl-ridge" aria-hidden="true"></div>
+<div class="fog f2" aria-hidden="true"></div>
+<div class="dl dl-cabin" aria-hidden="true"></div>
+<div class="dl dl-front" aria-hidden="true"></div>
 <div class="lantern-glow" aria-hidden="true"></div>
 <div class="motes" id="motes" aria-hidden="true"></div>
 <div class="lit-dark" id="litdark" aria-hidden="true"></div>
@@ -53,45 +57,44 @@
 <span class="eyes e3" aria-hidden="true"><i class="ei"><b></b><b></b></i></span>
 <div class="ghost-zone" id="gzone" aria-hidden="true"></div>
 <figure class="ghost" id="ghost" hidden><img src="/creatures/snawfus.webp" alt="" width="420" height="560" loading="lazy"><figcaption id="ghostsay" role="status"></figcaption></figure>
+
+<div class="hs-layer" id="hslayer">
+<button class="hs h-game" type="button" data-note="n-game" aria-expanded="false" aria-controls="n-game"><span class="sr">The moon: The Hollow Veil</span><i aria-hidden="true"></i></button>
+<button class="hs h-beasts" type="button" data-note="n-beasts" aria-expanded="false" aria-controls="n-beasts"><span class="sr">The creature on the ridge: Things in the hollow</span><i aria-hidden="true"></i></button>
+<button class="hs h-about" type="button" data-note="n-about" aria-expanded="false" aria-controls="n-about"><span class="sr">The cabin: About the Studio</span><i aria-hidden="true"></i></button>
+<button class="hs h-play" type="button" data-note="n-play" aria-expanded="false" aria-controls="n-play"><span class="sr">The road: Play Free in Your Browser</span><i aria-hidden="true"></i></button>
+<button class="hs h-contact" type="button" data-note="n-contact" aria-expanded="false" aria-controls="n-contact"><span class="sr">The trees: Contact and Support</span><i aria-hidden="true"></i></button>
+</div>
 </div>
 <div class="hero-shade" aria-hidden="true"></div>
+<div class="notes">
+<aside class="note-card" id="n-game" role="dialog" aria-labelledby="n-game-h" hidden><button class="nc-x" type="button" aria-label="Close">&times;</button>
+<h2 id="n-game-h">The Hollow Veil</h2><p>Ozark Hollow Game Co. is an independent studio in Springfield, Missouri. Our first game is The Hollow Veil, a woodcut-style RPG built on Ozark folklore and cryptids. You can play it free in your browser right now.</p>
+<p class="moonsay" id="moonsay" role="status" aria-live="polite"></p>
+<p class="nc-links"><a href="/game.html">Meet The Hollow Veil</a></p></aside>
+<aside class="note-card" id="n-beasts" role="dialog" aria-labelledby="n-beasts-h" hidden><button class="nc-x" type="button" aria-label="Close">&times;</button>
+<h2 id="n-beasts-h">Things in the hollow</h2><p>Creatures and legends pulled from Ozark folklore and cryptid stories</p>
+<p class="nc-links"><a href="/game.html#beasts">Things in the hollow</a></p></aside>
+<aside class="note-card" id="n-about" role="dialog" aria-labelledby="n-about-h" hidden><button class="nc-x" type="button" aria-label="Close">&times;</button>
+<h2 id="n-about-h">Our first game</h2><p>We make games out of the hills: old stories, strange creatures, and whatever&#x27;s waiting in the dark between the trees.</p>
+<p class="nc-links"><a href="/about.html">About the Studio</a></p></aside>
+<aside class="note-card" id="n-play" role="dialog" aria-labelledby="n-play-h" hidden><button class="nc-x" type="button" aria-label="Close">&times;</button>
+<h2 id="n-play-h">Play Free in Your Browser</h2><p>Play free now in any modern web browser. Coming to iPhone.</p>
+<p class="nc-links"><a href="https://injxtb7.github.io/the-hollow-veil/">Play Free in Your Browser</a></p></aside>
+<aside class="note-card" id="n-contact" role="dialog" aria-labelledby="n-contact-h" hidden><button class="nc-x" type="button" aria-label="Close">&times;</button>
+<h2 id="n-contact-h">Contact</h2><p>Questions, bug reports, or just want to say hey? Write to nick@ozarkhollowgames.com.</p><p>Stuck in the hollow? Most answers are below. If yours isn&#x27;t, write to us and we&#x27;ll help you find your way out.</p>
+<p class="nc-links"><a href="mailto:nick@ozarkhollowgames.com">nick@ozarkhollowgames.com</a> <a href="/support.html">Get Support</a></p></aside>
+</div>
 <div class="hero-text"><div class="wrap">
-<p class="eyebrow">Ozark Hollow Game Co.</p>
-<h1>We make games out of the hills: old stories, strange creatures, and whatever&#x27;s waiting in the dark between the trees.</h1>
+<h1 class="studio">Ozark Hollow Game Co.</h1>
 <p class="tagline">Folklore you can explore.</p>
 <div class="cta-row">
 <a class="btn gold big" href="https://injxtb7.github.io/the-hollow-veil/"><span class="tri" aria-hidden="true"></span>Play Free in Your Browser</a>
-<a class="btn big alt" href="/game.html">Meet The Hollow Veil</a>
 </div>
-<p class="moonsay" id="moonsay" role="status" aria-live="polite"></p>
+<p class="hs-hint"><i aria-hidden="true"></i>Catch a firefly to explore.</p>
+<button class="tilt-btn" type="button" hidden>Tilt your phone to look around</button>
 </div></div>
 </section>
-
-<section class="paper"><div class="wrap">
-<div class="panel cols">
-<div>
-<h2>Our first game</h2>
-<h3 class="gtitle">The Hollow Veil</h3>
-<p>Ozark Hollow Game Co. is an independent studio in Springfield, Missouri. Our first game is The Hollow Veil, a woodcut-style RPG built on Ozark folklore and cryptids. You can play it free in your browser right now.</p>
-<div class="cta-row"><a class="btn gold" href="https://injxtb7.github.io/the-hollow-veil/">Play Free in Your Browser</a><a class="btn" href="/game.html">Meet The Hollow Veil</a></div>
-<p class="note">Coming to iPhone.</p>
-<!-- App Store badge goes here once the iPhone version is approved and live. Hidden on purpose. -->
-</div>
-<figure>
-<div class="frame"><img src="/art/key-art.webp" alt="The Hollow Veil key art." width="1280" height="720" loading="lazy"></div>
-</figure>
-</div>
-</div></section>
-
-<section class="ink"><div class="wrap">
-<div class="shotrow">
-<figure><div class="frame"><img src="/shots/overworld.webp" alt="Walking the village with a lantern, with on-screen touch controls." width="560" height="1212" loading="lazy"></div></figure>
-<figure><div class="frame"><img src="/shots/dialogue.webp" alt="Granny Ila speaking to the player in the village of Yarrow Crossing at dusk." width="560" height="1212" loading="lazy"></div></figure>
-<figure><div class="frame"><img src="/shots/letter.webp" alt="A letter from Granny Ila on parchment, with a wax seal." width="560" height="1212" loading="lazy"></div></figure>
-</div>
-<p class="note center">Screenshots taken from the live game in a browser.</p>
-<div class="cta-row center"><a class="btn gold" href="https://injxtb7.github.io/the-hollow-veil/">Play Free in Your Browser</a><a class="btn" href="/about.html">About the Studio</a><a class="btn" href="/support.html">Get Support</a></div>
-</div></section>
 
 </main>
 <footer class="site"><div class="wrap">
@@ -105,7 +108,7 @@
 <li><a href="/support.html">Support</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/contact.html">Contact</a></li>
 </ul>
 </div>
-<button class="peek" id="peek" type="button" aria-label="Something is watching from the trees" hidden><img src="/art/icon-192.png" alt="" width="72" height="72" loading="lazy"></button>
+<button class="peek" id="peek" type="button" aria-label="Something is watching from the trees" hidden><img src="/art/howler-peek.webp" alt="" width="72" height="72" loading="lazy"></button>
 <p class="peek-say" id="peek-say" role="status" aria-live="polite" hidden></p>
 </footer>
 <script src="/site.js" defer></script>
