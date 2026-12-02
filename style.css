@@ -415,3 +415,11 @@ footer.site{border:0;box-shadow:none;background:linear-gradient(180deg,#080907,#
 .moonglow{animation:moonpulse 6s ease-in-out infinite}
 @keyframes moonpulse{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.95)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.fog,.moonglow{animation:none!important}}
+/* ROUND 6: footer Howler badge shown whole, sitting on the footer's top edge (Nick 4:05 PM) */
+.peek{height:72px;bottom:auto;top:-36px;overflow:hidden;border-radius:50%;z-index:5;box-shadow:0 0 0 3px var(--ink),0 0 0 5px rgba(232,131,58,.55),0 0 16px rgba(232,131,58,.35);transform:scale(.6);opacity:0;transition:transform .6s ease,opacity .6s ease}
+.peek.up{transform:none;opacity:1}
+.peek img{display:block}
+.peek-say{bottom:calc(100% + 6px)}
+.peek{background:#0e0d0b}
+.peek img{border-radius:0;transform:scale(.86);-webkit-mask:radial-gradient(circle at 50% 50%,#000 60%,transparent 71%);mask:radial-gradient(circle at 50% 50%,#000 60%,transparent 71%)}
+@media (min-width:561px){.peek{top:-62px}}
