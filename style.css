@@ -426,3 +426,9 @@ footer.site{border:0;box-shadow:none;background:linear-gradient(180deg,#080907,#
 /* ROUND 7 (Nick 4:22 PM): iOS Safari painted the blend overlays opaque (fog, no art). Night grade is now baked into *-night.webp; CSS overlays and filter switched off. */
 .face.front img[src*="snawfus"],.face.front img[src*="ozark-howler"]{filter:none}
 .face.front:has(img[src*="snawfus"])::before,.face.front:has(img[src*="ozark-howler"])::before,.face.front:has(img[src*="snawfus"])::after,.face.front:has(img[src*="ozark-howler"])::after{display:none}
+
+/* ===== ROUND 8 (Gandalf): labelled fireflies, home game section, launch list, footer socials ===== */
+.hs-label{position:absolute;left:50%;top:calc(50% + 15px);transform:translateX(-50%);white-space:nowrap;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--parchment);text-shadow:0 1px 3px #000,0 0 9px #000;opacity:.85;pointer-events:none}
+.hs:hover .hs-label,.hs:focus-visible .hs-label,.hs[aria-expanded="true"] .hs-label{color:#ffe3a6;opacity:1}
+.socials a{margin-right:16px}
+.launch-p{max-width:38em}
